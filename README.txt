@@ -1,11 +1,13 @@
-ORCHARD INTERACTIVE  |  29 December 2026
+ORCHARD INTERACTIVE
+This folder contains the complete static site for orchardvrstudio.com.
+Upload the contents of this folder directly to the GitHub Pages publishing root.
+Keep index.html, CNAME, styles.css, config.js and main.js beside the assets,
+privacy-policy, support and terms folders. The three older page names redirect.
 
-Merge this update into the existing site root. Keep the existing homepage (index.html), assets directory and CNAME. The homepage uses main.js to update its navigation links when loaded. Keep the script tag on that page. Replace old files with the same names and include the three new directories. Serve over HTTP or HTTPS with directory index support, for example GitHub Pages.
+To preview locally, run python -m http.server 8000 in this folder and open
+http://localhost:8000/ in a browser. Verify the public site after deployment.
 
-Public addresses
-https://orchardvrstudio.com/
-https://orchardvrstudio.com/privacy-policy/
-https://orchardvrstudio.com/support/
-https://orchardvrstudio.com/terms/
-
-The old .html addresses forward visitors to the new pages. Use the new privacy URL in Meta App Submission. Test the link while signed out. Check that the listed providers and data uses match your builds and that the inbox can handle verified deletion requests before resubmitting. The terms still include the existing starter-template note.
+Homepage   https://orchardvrstudio.com/
+Privacy    https://orchardvrstudio.com/privacy-policy/
+Support    https://orchardvrstudio.com/support/
+Terms      https://orchardvrstudio.com/terms/
